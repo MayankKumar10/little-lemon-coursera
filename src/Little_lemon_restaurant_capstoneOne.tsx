@@ -1,10 +1,10 @@
 import React, { useState, useReducer, useEffect, useMemo, useRef } from 'react';
-import greekSaladPhoto from './assets/restaurant/greek-salad.jpg';
-import elenaAvatar from './assets/restaurant/elena-avatar.jpg';
-import marcusAvatar from './assets/restaurant/marcus-avatar.jpg';
-import priyaAvatar from './assets/restaurant/priya-avatar.jpg';
-import davidAvatar from './assets/restaurant/david-avatar.jpg';
-import ratingStar from './assets/restaurant/rating-star.png';
+import greekSaladPhoto from './assets/images/greek-salad.jpg';
+import elenaAvatar from './assets/images/elena-avatar.jpg';
+import marcusAvatar from './assets/images/marcus-avatar.jpg';
+import priyaAvatar from './assets/images/priya-avatar.jpg';
+import davidAvatar from './assets/images/david-avatar.jpg';
+import ratingStar from './assets/images/rating-star.png';
 import {
   Menu,
   X,

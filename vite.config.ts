@@ -9,4 +9,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [tailwindcss(), react()],
+  base: '/little-lemon-coursera/',
 })
